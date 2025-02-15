@@ -71,6 +71,12 @@
 - 자동화 기능 제공
 - 사용자 편의성 향상
 
+### **사례**
+
+![image](https://github.com/user-attachments/assets/6105ee9a-609f-4677-b510-103033a0a2b8)
+![image](https://github.com/user-attachments/assets/040e29c4-59d7-48e2-b7e5-4c57177909f5)
+
+
 #### **발표 노트:**
 "스마트디바이스는 IoT를 구성하는 핵심 요소로, 인터넷에 연결되어 데이터를 주고받는 기기입니다. 이 기기들은 실시간으로 데이터를 처리하고, 사용자의 편의성을 높이는 기능을 수행합니다."
 
