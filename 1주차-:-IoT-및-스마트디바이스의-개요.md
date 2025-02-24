@@ -80,6 +80,10 @@
 
 https://www.coex.co.kr/exhibitions/%EC%8A%A4%EB%A7%88%ED%8A%B8%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4-x-%EC%86%8C%ED%98%95%EA%B0%80%EC%A0%84%EC%87%BC/
 
+### **스마트디바이스의 분류**
+[스마트디바이스의 분류](https://github.com/dhryu60/-/wiki/%EC%8A%A4%EB%A7%88%ED%8A%B8-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EB%B3%84-%EB%B6%84%EB%A5%98)
+
+
 #### **발표 노트:**
 "스마트디바이스는 IoT를 구성하는 핵심 요소로, 인터넷에 연결되어 데이터를 주고받는 기기입니다. 이 기기들은 실시간으로 데이터를 처리하고, 사용자의 편의성을 높이는 기능을 수행합니다."
 
