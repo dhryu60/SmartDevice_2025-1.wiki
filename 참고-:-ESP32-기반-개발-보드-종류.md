@@ -1,98 +1,103 @@
-# **📌 NodeMCU 이외 ESP32 기반 보드 종류**
+# **📌 ESP32 기반 개발 보드 종류**
 
-ESP32는 다양한 개발 보드로 출시되어 있으며, 프로젝트 목적에 따라 선택할 수 있다.  
-다음은 **ESP32를 기반으로 한 대표적인 개발 보드**를 정리한 목록이다.
-
----
-
-## **1. ESP32 DevKit V1**
-- **Espressif Systems에서 개발한 공식 ESP32 개발 보드.**
-- **일반적인 IoT 및 임베디드 시스템 프로젝트에 가장 많이 사용됨.**
-- 듀얼 코어 Xtensa LX6 (240MHz)
-- Wi-Fi 및 Bluetooth 4.2/BLE 지원
-- 30~38개의 GPIO 핀 제공
-- MicroUSB 인터페이스 사용
-
-🖼 **보드 이미지:**  
-![ESP32 DevKit V1](https://upload.wikimedia.org/wikipedia/commons/7/70/Esp32.jpg)
+ESP32는 Espressif Systems에서 개발한 저전력, 고성능 마이크로컨트롤러로 다양한 개발 보드에 적용.  
+NodeMCU 외에도 여러 ESP32 기반 보드가 존재하며, 각각의 특성과 용도에 따라 선택.
 
 ---
 
-## **2. ESP32-WROOM-32**
-- **ESP32 모듈(WROOM-32)을 탑재한 소형 개발 보드.**
-- 초소형 설계로 PCB에 직접 장착 가능.
-- Wi-Fi 및 Bluetooth 4.2/BLE 지원
-- GPIO 핀 수가 적고, 일부 핀이 내부적으로 사용됨.
-- 저전력 및 배터리 구동이 필요한 프로젝트에 적합.
+## **1. ESP32 기반 대표적인 개발 보드**
 
-🖼 **보드 이미지:**  
-![ESP32-WROOM-32](https://www.espressif.com/sites/default/files/hero-banner/image/esp32-wroom-32-banner_1.jpg)
-
----
-
-## **3. ESP32-CAM**
-- **카메라 모듈(OV2640)과 Wi-Fi/Bluetooth 기능을 포함한 ESP32 보드.**
-- 이미지 및 영상 처리를 위한 AIoT 프로젝트에 적합.
-- GPIO 핀이 적어 확장성이 낮음.
-- MicroSD 카드 슬롯 내장.
-
-🖼 **보드 이미지:**  
-![ESP32-CAM](https://static-cdn.jtvnw.net/jtv_user_pictures/a3a3e0e2-1c19-4482-a4d1-65d26d931923-profile_image-300x300.png)
+### **✅ 1. ESP32-DevKitC**
+- **Espressif Systems에서 공식 출시한 개발 보드**
+- 기본 ESP32-WROOM-32 모듈을 사용
+- 듀얼 코어 프로세서 (240MHz)
+- Wi-Fi + Bluetooth 4.2 지원
+- 34개 GPIO 핀 제공 (ADC, PWM, UART, SPI, I2C 포함)
+- **용도:** IoT, 임베디드 시스템, 프로토타이핑
 
 ---
 
-## **4. ESP32-S2**
-- **ESP32의 단일 코어 버전으로, 보안 기능이 강화됨.**
-- Wi-Fi 지원, Bluetooth 미지원.
-- USB-OTG 기능 제공 (USB 기기로 사용 가능).
-- 보안이 중요한 IoT 애플리케이션에 적합.
-
-🖼 **보드 이미지:**  
-![ESP32-S2](https://docs.espressif.com/projects/esp-idf/en/latest/_images/esp32s2-devkitc-1-v1.1-pinout-front.jpg)
+### **✅ 2. ESP32-WROVER**
+- **ESP32-DevKitC의 업그레이드 버전**
+- **PSRAM(8MB) 내장** → 더 큰 데이터 저장 가능
+- Wi-Fi + Bluetooth 지원
+- 딥러닝, AIoT 프로젝트에 적합
+- **용도:** 영상 스트리밍, 음성 인식, AI 연산
 
 ---
 
-## **5. ESP32-LyraT**
-- **ESP32 기반의 오디오 개발 보드.**
-- 음성 인식, AI 스피커 개발용으로 설계됨.
-- 고품질 DAC 및 오디오 프로세서 포함.
-- AI 및 스마트홈 관련 프로젝트에 적합.
-
-🖼 **보드 이미지:**  
-![ESP32-LyraT](https://docs.espressif.com/projects/esp-adf/en/latest/_images/lyrat-v4.3-layout-01.png)
+### **✅ 3. TTGO T-Display ESP32**
+- **1.14인치 TFT LCD 디스플레이 내장**
+- ESP32 기반 듀얼 코어, Wi-Fi/Bluetooth 지원
+- 충전식 배터리 연결 가능
+- **용도:** 디스플레이 기반 프로젝트, IoT 대시보드
 
 ---
 
-## **6. TTGO T-Display**
-- **ESP32 기반의 TFT LCD 디스플레이 내장 보드.**
-- 1.14~1.3인치 LCD 화면 포함.
-- 소형 UI 및 데이터 시각화 프로젝트에 적합.
-- 배터리 및 저전력 IoT 기기에 활용 가능.
+### **✅ 4. M5Stack 시리즈**
+M5Stack은 **ESP32 기반의 모듈형 개발 보드**로, 여러 시리즈가 존재합니다.
 
-🖼 **보드 이미지:**  
-![TTGO T-Display](https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-T-Display/main/image.jpg)
+#### **🔹 M5Stack Core2**
+- **터치스크린 LCD 내장**
+- 마이크 및 IMU(자이로센서) 포함
+- 배터리 내장 및 확장 가능
+- **용도:** 교육용 IoT, 스마트 기기 개발
+
+#### **🔹 M5StickC**
+- 초소형 ESP32 기반 보드
+- LCD 화면 포함, 저전력 설계
+- **용도:** 웨어러블 디바이스, 센서 데이터 로깅
+
+#### **🔹 M5Stack Atom**
+- **ESP32-PICO-D4 칩셋 사용**
+- 초소형 크기 (24x24mm)
+- RGB LED 및 적외선 송신 기능 내장
+- **용도:** 초소형 IoT 센서, 스마트 리모컨
 
 ---
 
-## **7. M5Stack**
-- **ESP32 기반의 모듈형 개발 보드.**
-- 디스플레이, 버튼, 확장 모듈 포함.
-- 프로토타이핑 및 산업용 IoT에 적합.
-- 다양한 모듈 (GPS, 센서, 카메라 등)과 호환 가능.
+### **✅ 5. LILYGO 시리즈**
+LILYGO는 ESP32 기반의 특수 목적 개발 보드를 다수 생산하는 브랜드입니다.
 
-🖼 **보드 이미지:**  
-![M5Stack](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/products/core/m5stack_basic/image/m5stack_basic.jpg)
+#### **🔹 LILYGO T-Watch**
+- 스마트워치 형태의 ESP32 보드
+- **터치스크린 + 배터리 내장**
+- BLE 및 Wi-Fi 지원
+- **용도:** 웨어러블 IoT 기기, 스마트워치 개발
+
+#### **🔹 LILYGO T-SIM7000**
+- **LTE 및 GPS 모듈 내장**
+- ESP32 기반 IoT 보드
+- **용도:** 원격 모니터링, GPS 트래킹, 스마트 농업
 
 ---
 
-## **📌 결론**
-ESP32 기반 보드는 프로젝트 특성에 따라 선택해야 한다.  
-✅ **일반적인 개발**: ESP32 DevKit V1  
-✅ **소형 및 저전력**: ESP32-WROOM-32  
-✅ **카메라 프로젝트**: ESP32-CAM  
-✅ **보안 및 USB 기능**: ESP32-S2  
-✅ **AI 음성 인식**: ESP32-LyraT  
-✅ **디스플레이 포함**: TTGO T-Display  
-✅ **산업용 및 모듈 확장**: M5Stack  
+### **✅ 6. WEMOS LOLIN32 시리즈**
+- **초소형 ESP32 개발 보드**
+- USB Type-C 충전 지원
+- 저렴한 가격으로 IoT 프로젝트에 최적
+- **용도:** 일반적인 ESP32 기반 개발 및 실험
 
-➡️ **프로젝트에 맞는 ESP32 보드를 선택하고 최적의 성능을 경험하자! 🚀**
+---
+
+## **2. ESP32 개발 보드 비교**
+| 보드명 | 주요 특징 | 디스플레이 | 추가 기능 |
+|--------|----------|------------|------------|
+| **ESP32-DevKitC** | 표준 ESP32 개발 보드 | ❌ | Wi-Fi, Bluetooth |
+| **ESP32-WROVER** | PSRAM(8MB) 내장 | ❌ | 고성능 연산 |
+| **TTGO T-Display** | 1.14" TFT LCD 포함 | ✅ | 소형 디스플레이 |
+| **M5Stack Core2** | 터치스크린 내장 | ✅ | 배터리 내장 |
+| **M5StickC** | 초소형, 저전력 | ✅ | 웨어러블 |
+| **LILYGO T-Watch** | 스마트워치 형태 | ✅ | BLE, Wi-Fi 지원 |
+| **LILYGO T-SIM7000** | LTE/GPS 내장 | ❌ | 원격 모니터링 |
+
+---
+
+## **3. 결론**
+🔹 **일반적인 IoT 개발** → **ESP32-DevKitC**  
+🔹 **고성능 연산 (AI/영상처리)** → **ESP32-WROVER**  
+🔹 **디스플레이 포함 프로젝트** → **TTGO T-Display, M5Stack Core2**  
+🔹 **웨어러블 및 소형 기기** → **M5StickC, LILYGO T-Watch**  
+🔹 **GPS 및 LTE 지원 프로젝트** → **LILYGO T-SIM7000**  
+
+💡 **ESP32 기반 보드는 목적에 따라 다양한 옵션이 있으므로, 프로젝트에 맞는 보드를 선택! 🚀**
