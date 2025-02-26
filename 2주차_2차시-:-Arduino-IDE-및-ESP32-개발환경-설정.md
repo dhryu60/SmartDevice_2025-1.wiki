@@ -41,3 +41,66 @@ ESP32 보드를 Arduino IDE에서 인식하고 프로그래밍할 수 있도록 
 ### **🔹 1단계: ESP32 보드 매니저 설정**
 1. **Arduino IDE 실행 후, "파일(File) > 환경 설정(Preferences)" 클릭**
 2. **추가적인 보드 매니저 URLs 입력란에 아래 URL 추가 후 "확인" 클릭**  
+3. **사이드 탭에서 "보드 매니저(Board Manager)" 선택**
+4. 검색 창에 `"esp32 by Espressif Systems"` 입력 후 설치
+
+✅ **Tip:** 설치 완료 후, ESP32 기반의 다양한 개발 보드를 선택 가능
+
+---
+
+### **🔹 2단계: ESP32 보드 및 포트 선택**
+1. **상단 툴바에서 "보드 및 포트 선택" 클릭**
+2. `"DOIT ESP32 DEVKIT V1"` 선택 (기본 ESP32 개발보드)
+3. **포트(Port) 설정 확인**
+- Windows의 경우: `장치 관리자(Device Manager) → 포트(COM & LPT)`에서 확인 가능  
+- Mac의 경우: `/dev/ttyUSB0` 또는 `/dev/cu.SLAB_USBtoUART` 확인  
+
+✅ **Tip:** 보드가 정상적으로 연결되었는지 확인하려면, **"도구(Tools) > 포트(Port)"**에서 확인 가능
+
+---
+
+### **🔹 3단계: 시리얼 드라이버(CP210x) 설치**
+ESP32 보드를 컴퓨터에서 인식하려면 **CP210x USB to UART 드라이버**가 필요함.
+
+1. **장치 관리자(Device Manager)에서 CP210x 포트 확인**
+2. **드라이버 다운로드:**  
+- [CP210x 드라이버 다운로드](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads)
+3. **드라이버 설치 후, 장치 관리자로 이동하여 포트 확인**
+4. 정상적으로 ESP32가 연결되었는지 확인  
+
+✅ **Tip:** 드라이버가 정상적으로 설치되지 않으면, USB 케이블을 교체하거나 다른 포트에 연결하여 확인
+
+---
+
+## **5. ESP32 기본 예제 실행 - Blink 프로그램**
+### **🔹 Blink 코드란?**
+- ESP32 보드의 내장 LED를 깜빡이게 하는 기본적인 코드
+- 보드가 정상적으로 작동하는지 확인하는 첫 번째 실습
+
+### **🔹 Blink 코드 실행 방법**
+1. **Arduino IDE에서 "파일(File) > 예제(Examples) > 01.Basics > Blink" 선택**
+2. **코드 업로드**
+- 상단 툴바의 **"업로드(Upload)"** 버튼 클릭
+- **업로드 완료 메시지 확인**
+3. **ESP32 보드의 LED가 깜빡이는지 확인**
+
+✅ **Tip:** LED가 깜빡이지 않으면, **포트 설정** 및 **보드 연결 상태** 확인
+
+---
+
+## **6. Blink 예제 코드 분석**
+```cpp
+// 내장 LED가 연결된 핀 번호 설정
+int ledPin = 2;
+
+void setup() {
+pinMode(ledPin, OUTPUT); // LED 핀을 출력 모드로 설정
+}
+
+void loop() {
+digitalWrite(ledPin, HIGH); // LED 켜기
+delay(1000); // 1초 대기
+digitalWrite(ledPin, LOW); // LED 끄기
+delay(1000); // 1초 대기
+}
+
