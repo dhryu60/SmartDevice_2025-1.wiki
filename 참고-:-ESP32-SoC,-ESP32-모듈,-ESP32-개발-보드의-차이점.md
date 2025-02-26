@@ -69,6 +69,7 @@ ESP32 개발 보드는 **ESP32 모듈을 탑재하고, 개발에 필요한 기�
 | **LilyGO T-Display ESP32** | ESP32-WROOM-32 | 내장 OLED 디스플레이 포함 |
 
 ✅ **ESP32 개발 보드는 USB 연결만으로 쉽게 프로그래밍할 수 있으며, 실습과 테스트에 적합합니다.**
+![image](https://github.com/user-attachments/assets/6953ff90-95b0-4197-867e-163a272cd6a5)
 
 ---
 
