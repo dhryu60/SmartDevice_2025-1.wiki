@@ -104,3 +104,29 @@ digitalWrite(ledPin, LOW); // LED 끄기
 delay(1000); // 1초 대기
 }
 
+## **7. 추가 실습 - LED 점멸 속도 조절**
+### **🔹 실습 목표**
+- `delay()` 값을 변경하여 **LED 점멸 속도를 조절**하는 방법을 학습한다.
+- 코드를 수정하고 업로드하는 과정을 반복하며 **ESP32 프로그래밍에 익숙해진다**.
+
+### **🔹 실습 방법**
+1. **기존 Blink 코드에서 `delay(1000);` 값을 `delay(500);`으로 변경**
+2. **업로드 후 LED 점멸 속도가 빨라지는지 확인**
+3. **`delay(2000);`으로 변경하여 점멸 속도가 느려지는지 확인**
+
+### **🔹 실습 코드 예시**
+```cpp
+// 내장 LED가 연결된 핀 번호 설정
+int ledPin = 2; 
+
+void setup() {
+  pinMode(ledPin, OUTPUT); // LED 핀을 출력 모드로 설정
+}
+
+void loop() {
+  digitalWrite(ledPin, HIGH); // LED 켜기
+  delay(500); // 0.5초 대기
+  digitalWrite(ledPin, LOW); // LED 끄기
+  delay(500); // 0.5초 대기
+}
+
