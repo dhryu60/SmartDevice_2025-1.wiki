@@ -28,6 +28,9 @@ ESP32 SoC는 마이크로컨트롤러(MCU)로, 프로세서, Wi-Fi, Bluetooth, �
 📌 **ESP32 SoC는 단독으로 사용하기 어려우며, 전원 회로, 안테나, 플래시 메모리 등 추가 부품이 필요합니다.**  
 ✅ **따라서, 이를 포함한 ESP32 모듈이 일반적으로 사용됩니다.**
 
+
+![image](https://github.com/user-attachments/assets/e5a99c96-d28b-40c1-9b94-345bf39a0fdd)
+
 ---
 
 ## **3. ESP32 모듈 (ESP32-WROOM-32 등)**
