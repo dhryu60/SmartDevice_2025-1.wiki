@@ -36,6 +36,9 @@ ESP32는 다양한 GPIO 핀을 제공하며, 이를 통해 디지털 및 아날�
 - DAC 출력: GPIO 25, 26
 - ADC 입력: GPIO 36-39 (ADC1), GPIO 0, 2, 4, 12-15, 25-27 (ADC2)
 
+
+![image](https://github.com/user-attachments/assets/2db11a90-1007-470e-b983-d68929317173)
+
 ---
 
 ## 3. 디지털 출력 (LED 제어)
