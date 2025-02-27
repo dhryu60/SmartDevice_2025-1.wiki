@@ -106,6 +106,8 @@ void loop() {
 ---
 
 ## 5. 아날로그 출력 (PWM)
+![image](https://github.com/user-attachments/assets/5eb01e1b-548b-4dd6-bc5e-38cda58accd9)
+
 ### 🔹 실습 목표
 PWM 출력을 이용하여 LED 밝기를 조절하는 실습을 진행합니다.
 
@@ -144,7 +146,7 @@ void loop() {
 
 ## 6. 아날로그 입력 (가변 저항)
 
-![image](https://github.com/user-attachments/assets/5eb01e1b-548b-4dd6-bc5e-38cda58accd9)
+![image](https://github.com/user-attachments/assets/8ec0582d-d8b1-4198-a145-987b61cec795)
 
 ### 🔹 실습 목표
 가변 저항 값을 읽어 LED 밝기를 조절하는 실습을 진행합니다.
@@ -159,7 +161,8 @@ void loop() {
   - VCC: **3.3V**
   - GND: **GND**
 
-![image](https://github.com/user-attachments/assets/bbcccb0c-af0e-45f7-b81d-03f72f2598df)
+![image](https://github.com/user-attachments/assets/d9ff841b-9878-4478-82d5-4ea8132c6f22)
+
 
 
 ### 🔹 코드 작성
