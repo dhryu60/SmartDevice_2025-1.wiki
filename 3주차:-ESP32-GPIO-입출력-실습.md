@@ -74,4 +74,140 @@ void loop() {
 - 디지털 신호를 일정한 비율로 조절하여 아날로그처럼 동작하게 하는 방식.
 - LED 밝기 조절, 모터 속도 제어 등에 사용된다.
 *ESP32의 PWM 기능*
+
+##**📖 8장: 아날로그 출력 회로 연결**
+📌 **필요한 부품**
+✅ ESP32 보드
+✅ LED 모듈
+✅ 점퍼 케이블
+
+📌 **회로 연결 방법**
+
+- ESP32 GPIO 4 → LED 모듈 S
+- ESP32 GND → LED 모듈 G
+- ESP32 3.3V → LED 모듈 V
+
+##**📖 9장: 아날로그 출력 코드 작성**
+```cpp
+
+#define LED_PIN 4
+
+void setup() {
+  pinMode(LED_PIN, OUTPUT);
+}
+
+void loop() {
+  for (int brightness = 0; brightness <= 255; brightness++) {
+    analogWrite(LED_PIN, brightness);
+    delay(10);
+  }
+  for (int brightness = 255; brightness >= 0; brightness--) {
+    analogWrite(LED_PIN, brightness);
+    delay(10);
+  }
+}
+```
+
+##**📖 10장: 디지털 입력 – 버튼을 이용한 LED 제어**
+
+**디지털 입력이란?**
+- 버튼, 스위치와 같은 장치에서 HIGH(1) 또는 LOW(0)를 감지하는 방식.
+
+**실습 목표:**
+- 버튼을 누르면 LED가 켜지고, 놓으면 꺼지는 기능 구현.
+
+##**📖 11장: 디지털 입력 회로 연결**
+📌 필요한 부품
+✅ ESP32 보드
+✅ LED 모듈
+✅ 버튼 모듈
+✅ 점퍼 케이블
+
+📌 회로 연결 방법
+
+- ESP32 GPIO 4 → LED 모듈 S
+- ESP32 GND → LED 모듈 G
+- ESP32 GPIO 33 → 버튼 모듈 S
+- ESP32 GND → 버튼 모듈 G
+
+##**📖 12장: 디지털 입력 코드 작성**
+```cpp
+
+#define LED_PIN 4
+#define BUTTON_PIN 33
+
+void setup() {
+  pinMode(LED_PIN, OUTPUT);
+  pinMode(BUTTON_PIN, INPUT);
+}
+
+void loop() {
+  if (digitalRead(BUTTON_PIN) == HIGH) {
+    digitalWrite(LED_PIN, HIGH);
+  } else {
+    digitalWrite(LED_PIN, LOW);
+  }
+}
+```
+
+##**📖 13장: 아날로그 입력 – 가변 저항을 이용한 LED 밝기 조절**
+**아날로그 입력이란?**
+- 0~4095 범위의 값을 읽어 다양한 센서 데이터를 처리하는 방식.
+
+**실습 목표:**
+- 가변 저항을 사용하여 LED 밝기를 조절해 보자.
+
+#**📖 14장: 아날로그 입력 회로 연결**
+📌 필요한 부품
+✅ ESP32 보드
+✅ LED 모듈
+✅ 가변 저항
+✅ 점퍼 케이블
+
+📌 회로 연결 방법
+
+- ESP32 GPIO 4 → LED 모듈 S
+- ESP32 GND → LED 모듈 G
+- ESP32 GPIO 34 → 가변 저항 S
+- ESP32 3.3V → 가변 저항 V
+- ESP32 GND → 가변 저항 G
+
+##**📖 15장: 아날로그 입력 코드 작성**
+```cpp
+
+#define LED_PIN 4
+#define POT_PIN 34
+
+void setup() {
+  pinMode(LED_PIN, OUTPUT);
+}
+
+void loop() {
+  int potValue = analogRead(POT_PIN); // 0~4095 범위의 값 읽기
+  int brightness = map(potValue, 0, 4095, 0, 255);
+  analogWrite(LED_PIN, brightness);
+}
+
+```
+
+##**📖 16장: ESP32 GPIO 실습 정리**
+- 디지털 출력: LED 켜고 끄기
+- 아날로그 출력: PWM을 이용한 LED 밝기 조절
+- 디지털 입력: 버튼을 이용한 LED 제어
+- 아날로그 입력: 가변 저항을 이용한 LED 밝기 조절
+
+##**📖 17장: 실습 결과 확인**
+✅ 버튼을 누르면 LED가 켜지는지 확인하라.
+✅ 가변 저항을 돌려 LED 밝기가 조절되는지 확인하라.
+✅ PWM을 이용한 LED 밝기 변화가 부드러운지 확인하라.
+
+##**📖 18장: 추가 실습**
+🔹 두 개의 버튼을 이용하여 LED 밝기를 증가/감소시키는 코드를 작성해 보아라.
+🔹 아날로그 입력을 이용하여 온도 센서 값을 읽고 표시해 보아라.
+
+##**📖 19장: 질의응답**
+궁금한 사항?
+
+##**📖 20장: 다음 주 예고**
+🔹 4주차: ESP32 Wi-Fi & Bluetooth 실습
 - 0~255 값 범위 설정 가능 (LED 밝기 조절)
