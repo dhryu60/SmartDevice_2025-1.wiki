@@ -128,7 +128,6 @@ void loop() {
 ✅ 점퍼 케이블  
 
 📌 #회로 연결 방법#
-
 - ESP32 GPIO 4 → LED 모듈 S  
 - ESP32 GND → LED 모듈 G  
 - ESP32 GPIO 33 → 버튼 모듈 S  
@@ -213,5 +212,5 @@ void loop() {
 궁금한 사항?
 
 ## **📖 20장: 다음 주 예고**
-🔹 4주차: ESP32 Wi-Fi & Bluetooth 실습
-- 0~255 값 범위 설정 가능 (LED 밝기 조절)
+🔹 4주차: ESP32 Wi-Fi & Bluetooth 실습  
+    - 0~255 값 범위 설정 가능 (LED 밝기 조절)
