@@ -76,6 +76,9 @@ void loop() {
 ### 🔹 실습 목표
 버튼 입력을 통해 LED를 제어하는 실습을 진행합니다.
 
+![image](https://github.com/user-attachments/assets/7351f49c-7a3c-42ec-b607-59a6af683168)
+
+
 ### 🔹 회로 연결
 - **LED 모듈**
   - S: **D4**
