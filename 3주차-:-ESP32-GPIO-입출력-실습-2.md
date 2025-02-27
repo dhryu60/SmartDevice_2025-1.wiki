@@ -51,6 +51,9 @@ ESP32의 디지털 출력을 이용하여 LED를 켜고 끄는 실습을 진행�
   - VCC(전원): **3.3V**
   - GND(접지): **GND**
 
+![image](https://github.com/user-attachments/assets/984c074a-5a42-45c4-8723-96ab3fed730d)
+
+
 ### 🔹 코드 작성
 ```cpp
 const int ledPin = 4; // D4 핀에 LED 연결
@@ -112,6 +115,9 @@ PWM 출력을 이용하여 LED 밝기를 조절하는 실습을 진행합니다.
   - VCC: **3.3V**
   - GND: **GND**
 
+![image](https://github.com/user-attachments/assets/413aaade-0e67-48cc-8d8d-a59b57b3ae95)
+
+
 ### 🔹 코드 작성
 ```cpp
 const int ledPin = 4;
@@ -137,6 +143,9 @@ void loop() {
 ---
 
 ## 6. 아날로그 입력 (가변 저항)
+
+![image](https://github.com/user-attachments/assets/5eb01e1b-548b-4dd6-bc5e-38cda58accd9)
+
 ### 🔹 실습 목표
 가변 저항 값을 읽어 LED 밝기를 조절하는 실습을 진행합니다.
 
@@ -149,6 +158,9 @@ void loop() {
   - S: **D34**
   - VCC: **3.3V**
   - GND: **GND**
+
+![image](https://github.com/user-attachments/assets/bbcccb0c-af0e-45f7-b81d-03f72f2598df)
+
 
 ### 🔹 코드 작성
 ```cpp
