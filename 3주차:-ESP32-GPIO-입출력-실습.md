@@ -18,6 +18,9 @@
   - 아날로그 입력 (ADC)
   - PWM 출력 (LED 밝기 조절, 모터 속도 조절)
 
+![image](https://github.com/user-attachments/assets/69549dba-83cd-4d93-ab4a-0c3f757afcc4)
+
+
 ---
 
 ## **📖 3장: ESP32의 GPIO 핀 구성**
@@ -46,10 +49,14 @@
 ✅ LED 모듈  
 ✅ 점퍼 케이블  
 
+![image](https://github.com/user-attachments/assets/5084c817-3aab-41a7-8bac-0f491c0de429)
+
+
 📌 **회로 연결 방법**  
 - **ESP32 GPIO 4 → LED 모듈 S**  
 - **ESP32 GND → LED 모듈 G**  
 - **ESP32 3.3V → LED 모듈 V**  
+![image](https://github.com/user-attachments/assets/2f112485-d731-48e3-b454-42bd8849d734)
 
 ---
 
@@ -79,6 +86,9 @@ void loop() {
 
 ## **📖 8장: 아날로그 출력 회로 연결**
 
+
+![image](https://github.com/user-attachments/assets/ead10811-c75c-4621-997f-171a5ace910e)
+
 📌 **필요한 부품**
 
 ✅ ESP32 보드  
@@ -90,6 +100,9 @@ void loop() {
 - ESP32 GPIO 4 → LED 모듈 S  
 - ESP32 GND → LED 모듈 G  
 - ESP32 3.3V → LED 모듈 V  
+
+![image](https://github.com/user-attachments/assets/76c15ac6-e6dd-46ed-9e1c-9873ef744ef1)
+
 
 ## **📖 9장: 아날로그 출력 코드 작성**
 ```cpp
@@ -116,6 +129,9 @@ void loop() {
 
 **디지털 입력이란?**
 - 버튼, 스위치와 같은 장치에서 HIGH(1) 또는 LOW(0)를 감지하는 방식.
+
+![image](https://github.com/user-attachments/assets/2d5210b0-a654-42ad-acd0-cc9acf3a14e9)
+
 
 **실습 목표:**
 - 버튼을 누르면 LED가 켜지고, 놓으면 꺼지는 기능 구현.
