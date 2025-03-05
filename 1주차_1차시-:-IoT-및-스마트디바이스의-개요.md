@@ -235,6 +235,12 @@ https://www.coex.co.kr/exhibitions/%EC%8A%A4%EB%A7%88%ED%8A%B8%EB%94%94%EB%B0%94
 ---
 
 ## **슬라이드 19: 참고 자료**
+
+
+
+
+
+
 ### **추천 참고 자료**
 - IoT 관련 서적
 - GitHub 튜토리얼
