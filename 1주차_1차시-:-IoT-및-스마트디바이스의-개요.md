@@ -236,7 +236,7 @@ https://www.coex.co.kr/exhibitions/%EC%8A%A4%EB%A7%88%ED%8A%B8%EB%94%94%EB%B0%94
 
 ## **슬라이드 19: 참고 자료**
 ### **과거 동영상 강의**
-https://youtu.be/qgge8EYiCyw
+https://youtu.be/qgge8EYiCyw  
 https://youtu.be/mqams0zxi8o
 
 ### **추천 참고 자료**
