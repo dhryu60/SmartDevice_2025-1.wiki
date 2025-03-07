@@ -11,6 +11,9 @@
 ---
 
 ## **2. Arduino IDE 2.0 소개**
+### **✅ IDE란?**  
+https://github.com/dhryu60/SmartDevice_2025-1/wiki/2%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-:-%ED%86%B5%ED%95%A9%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD(IDE)
+
 ### **✅ Arduino IDE란?**
 - **Arduino 보드를 프로그래밍하기 위한 통합 개발 환경(IDE)**
 - C++ 기반의 스케치(Sketch) 프로그래밍 지원
