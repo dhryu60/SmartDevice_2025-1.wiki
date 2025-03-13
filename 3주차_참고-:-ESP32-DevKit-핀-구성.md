@@ -3,6 +3,9 @@
 # 1. ESP32 DevKit 개요
 ESP32 DevKit은 Wi-Fi 및 Bluetooth 기능을 내장한 강력한 마이크로컨트롤러 개발 보드로, 다양한 GPIO 핀과 통신 인터페이스를 제공합니다.
 
+![image](https://github.com/user-attachments/assets/a128c717-ffa7-4d2e-9567-b0b0a8a4be68)
+
+
 # 2. 전원 공급 핀
 - **5V**: USB 또는 외부 전원 공급 가능
 - **3.3V (3V3)**: 내부 레귤레이터에서 출력된 안정된 전원
