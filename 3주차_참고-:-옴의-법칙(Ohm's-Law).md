@@ -1,6 +1,7 @@
 **옴의 법칙(Ohm's Law) 쉽게 이해하기**
 
 https://youtu.be/rOwaZb9h4Jc
+https://www.youtube.com/watch?v=BQoFX8r6gi0
 
 ## 1. 옴의 법칙이란?
 옴의 법칙은 전기 회로에서 **전압(Voltage, V)**, **전류(Current, I)**, **저항(Resistance, R)** 사이의 관계를 설명하는 기본적인 법칙입니다.
