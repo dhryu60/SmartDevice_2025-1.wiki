@@ -1,6 +1,6 @@
 **옴의 법칙(Ohm's Law) 쉽게 이해하기**
 
-https://youtu.be/eVfcVlcXo40
+https://youtu.be/eVfcVlcXo40  
 https://youtu.be/rOwaZb9h4Jc  
 https://www.youtube.com/watch?v=BQoFX8r6gi0
 
