@@ -4,7 +4,7 @@
 <h2>1. 풀업 저항과 풀다운 저항의 개념</h2>
 <p>전자회로 설계를 하다 보면 <strong>풀업 저항</strong>과 <strong>풀다운 저항</strong>이라는 용어를 자주 접하게 됩니다. 특히 디지털 회로 설계에서 입력 신호의 안정성을 보장하기 위해 많이 사용됩니다.</p>
 </ul>
-<li>https://youtu.be/6aFoLAhMzhQ</li>
+<li>(https://youtu.be/6aFoLAhMzhQ)</li>
 </ul>
 <h3>1.1 용어 정의</h3>
 <ul>
