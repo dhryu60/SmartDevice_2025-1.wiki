@@ -3,6 +3,8 @@
 # 1. PWM(Pulse Width Modulation) 개요
 PWM(펄스 폭 변조)은 디지털 신호를 사용하여 아날로그 출력처럼 보이도록 하는 기법입니다. ESP32는 최대 16채널의 PWM 출력을 지원하며, 주로 LED 밝기 조절, 모터 속도 제어, 오디오 신호 생성 등에 활용됩니다.
 
+https://youtu.be/b46f4I8ttN4
+
 # 2. ESP32의 PWM 특징
 - **LEDC(Low-Energy Digital Controller) 모듈 사용**
 - **최대 16채널 지원** (독립적인 16개의 PWM 출력 가능)
