@@ -1,4 +1,4 @@
-# 3주차: ESP32 GPIO 입출력 실습
+# 3-4주차: ESP32 GPIO 입출력 실습
 
 ## 1. 개요
 ESP32의 GPIO(General Purpose Input/Output) 핀을 활용하여 디지털 및 아날로그 입출력을 제어하는 방법을 학습합니다.
