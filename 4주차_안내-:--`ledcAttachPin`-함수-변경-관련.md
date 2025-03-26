@@ -1,4 +1,5 @@
-ESP32의 PWM(Pulse Width Modulation) 기능을 설정할 때 사용하는 `ledcAttachPin` 함수는 Arduino-ESP32 코어 버전에 따라 변경되었습니다. 이전에 사용되던 `ledcAttachPin`과 `ledcSetup` 함수는 Arduino-ESP32 코어 버전 3.0.0부터 단일 함수인 `ledcAttach`로 통합되었습니다. citeturn0search2
+ESP32의 PWM(Pulse Width Modulation) 기능을 설정할 때 사용하는 `ledcAttachPin` 함수는 Arduino-ESP32 코어 버전에 따라 변경되었습니다. 이전에 사용되던 `ledcAttachPin`과 `ledcSetup` 함수는 Arduino-ESP32 코어 버전 3.0.0부터 단일 함수인 `ledcAttach`로 통합되었습니다. 
+https://docs.espressif.com/projects/arduino-esp32/en/latest/migration_guides/2.x_to_3.0.html#ledc
 
 **변경 사항 요약:**
 
@@ -27,7 +28,7 @@ https://docs.espressif.com/projects/arduino-esp32/en/latest/migration_guides/2.x
    - **코어 버전 3.x.x 이상:** `ledcAttach` 함수를 사용하여 PWM을 설정합니다.
    - **코어 버전 2.x.x:** 기존의 `ledcSetup` 및 `ledcAttachPin` 함수를 계속 사용할 수 있습니다.
 
-2. **코어 버전 확인 및 변경:** 만약 기존 코드를 수정하지 않고 사용하고자 한다면, Arduino IDE에서 ESP32 보드 매니저를 통해 코어 버전을 2.x.x로 다운그레이드할 수 있습니다. citeturn0search10
+2. **코어 버전 확인 및 변경:** 만약 기존 코드를 수정하지 않고 사용하고자 한다면, Arduino IDE에서 ESP32 보드 매니저를 통해 코어 버전을 2.x.x로 다운그레이드할 수 있습니다. 
 
 **주의사항:**
 
