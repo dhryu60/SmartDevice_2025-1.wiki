@@ -21,6 +21,10 @@ PWM 신호는 일정한 주기로 ON/OFF를 반복하는 디지털 신호이며,
   - 0%: 항상 OFF (출력 0V)
   - 50%: ON/OFF 동일 (출력 평균값 50%)
   - 100%: 항상 ON (출력 최대)
+![esp32-pwm-01](https://github.com/user-attachments/assets/88f5f08d-e1f8-44b2-b0eb-360571f7d76a)
+![esp32-pwm-02](https://github.com/user-attachments/assets/cdbcd5db-a548-444c-8adf-af87d34459b2)
+![esp32-pwm-03](https://github.com/user-attachments/assets/1091a332-ca6b-4e61-861f-285098b998aa)
+
 
 # 4. ESP32에서 PWM 설정 방법
 ESP32의 PWM 기능은 **LEDC(Low-Energy Digital Controller)** 모듈을 사용하여 설정됩니다. LEDC 모듈을 통해 PWM 신호를 생성하기 위해 다음과 같은 파라미터를 설정해야 합니다.
