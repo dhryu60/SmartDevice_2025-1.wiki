@@ -20,7 +20,6 @@ https://docs.espressif.com/projects/arduino-esp32/en/latest/migration_guides/2.x
 
   이제 단일 함수인 `ledcAttach`를 사용하여 핀에 주파수와 해상도를 직접 설정합니다.
 
-https://docs.espressif.com/projects/arduino-esp32/en/latest/migration_guides/2.x_to_3.0.html#ledc
 
 **해결 방법:**
 
