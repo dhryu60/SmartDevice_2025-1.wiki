@@ -20,7 +20,7 @@ PWM 신호는 일정한 주기로 ON/OFF를 반복하는 디지털 신호이며,
 - **듀티 사이클(Duty Cycle, %)**: ON 상태 비율
   - 0%: 항상 OFF (출력 0V)
   - 50%: ON/OFF 동일 (출력 평균값 50%)
-  - 100%: 항상 ON (출력 최대)
+  - 100%: 항상 ON (출력 최대)   
 ![esp32-pwm-01](https://github.com/user-attachments/assets/88f5f08d-e1f8-44b2-b0eb-360571f7d76a)
 ![esp32-pwm-02](https://github.com/user-attachments/assets/cdbcd5db-a548-444c-8adf-af87d34459b2)
 ![esp32-pwm-03](https://github.com/user-attachments/assets/1091a332-ca6b-4e61-861f-285098b998aa)
