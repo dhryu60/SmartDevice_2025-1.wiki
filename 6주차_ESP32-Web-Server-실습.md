@@ -1,130 +1,158 @@
-# ESP32 Web Server 실습 강의안 (총 3시간)
+# ESP32 웹서버 강의 노트
+
+## 1. ESP32 WiFi 개요
+
+ESP32는 내장 WiFi 기능을 통해 웹서버 기능을 구현할 수 있습니다. WiFi 연결 모드:
+- **STA 모드**: 기존 WiFi 네트워크에 클라이언트로 접속
+- **AP 모드**: ESP32 자체가 WiFi 네트워크 제공 (Soft AP)
+- **보안 모드**: WPA2, WPA3 지원
+- **주변 네트워크 스캔**: SSID, 신호 강도 등의 정보 제공
 
 ---
 
-## 🧭 강의 목표
-- ESP32를 활용하여 웹 서버를 만들고, HTML을 통해 데이터를 표시하거나 제어하는 방법을 학습한다.
-- 센서 데이터를 웹 페이지에 표시하거나, 버튼을 통해 하드웨어(LED)를 제어하는 웹 인터페이스 구현
-- 외부에서도 접속 가능한 ESP32 웹서버 구성 체험
+## 2. 웹서버 개념
+
+웹서버는 클라이언트(브라우저)의 요청을 받아 웹페이지를 제공하는 역할을 합니다. ESP32는 간단한 웹서버를 구동해 다양한 센서 정보 제공 및 제어가 가능합니다.
 
 ---
 
-## 📚 강의 구성 (2시간 강의 + 1시간 실습)
+## 3. 간단한 웹서버 구축
 
-### 🕐 1교시 (1시간): ESP32 Web Server 기초
-
-#### 1. ESP32 WiFi 모드 이해 (20분)
-- STA 모드(Station, Client)
-- AP 모드(Access Point)
-- Dual 모드 (STA + AP)
-- WiFi 연결 시 주의사항: 2.4GHz만 지원
-
-#### 2. Web Server 기본 구조와 흐름 (20분)
-- 클라이언트 → 서버 요청 흐름
-- HTML 페이지 제공 방법
-- IP 확인 및 접속 방식
-
-#### 3. Hello WebServer 실습 코드 설명 (20분)
 ```cpp
 #include <WiFi.h>
-#include <WebServer.h>
 
-const char* ssid = "your_SSID";
-const char* password = "your_PASSWORD";
+const char* ssid = "YourSSID";
+const char* password = "YourPassword";
 
-WebServer server(80);
-
-void handleRoot() {
-  server.send(200, "text/plain", "Hello from ESP32!");
-}
+WiFiServer server(80);
 
 void setup() {
   Serial.begin(115200);
   WiFi.begin(ssid, password);
+
   while (WiFi.status() != WL_CONNECTED) {
-    delay(500); Serial.print(".");
+    delay(1000);
+    Serial.println("Connecting...");
   }
+
   Serial.println(WiFi.localIP());
-  server.on("/", handleRoot);
   server.begin();
 }
 
 void loop() {
-  server.handleClient();
+  WiFiClient client = server.available();
+  if (client) {
+    client.println("Hello from ESP32!");
+    delay(10);
+    client.stop();
+  }
 }
-
-```
-
-
-
----
-
-### 🕑 2교시 (1시간): LED 제어 및 센서 데이터 웹 표시
-
-#### 4. LED 제어 웹 서버 (30분)
-- AsyncWebServer 라이브러리 설치
-- HTML 내 `%STATE%`, `%BUTTON%` 자리표시자 사용
-- ON/OFF 버튼에 따라 LED 상태 제어
-
-**핵심 개념:**
-- HTML 파일 내 상태에 따른 동적 데이터 삽입
-- ESP32 서버에서 값 치환 후 전송
-
-#### 5. DHT11 온습도 표시 웹 서버 (30분)
-- DHT11 센서 연결: DHTPin = 18
-- Adafruit DHT 라이브러리 설치
-- 웹 페이지에 온도/습도 실시간 표시
-
-**핵심 스크립트:**
-- 2초마다 `GET /temperature`, `GET /humidity` 요청 → AJAX 응답값으로 HTML 업데이트
-
----
-
-### 🧪 실습 시간 (1시간)
-
-#### 🛠️ 실습 1: 나만의 HTML 디자인으로 ESP32 웹 서버 만들기 (20분)
-- HTML 문구를 변경하여 UI 커스터마이징
-- 웹서버의 응답 구조 이해
-
-#### 🛠️ 실습 2: 버튼을 눌러 LED 제어해보기 (20분)
-- 버튼 누르면 ON/OFF 상태 전환
-- 시리얼 모니터로 상태 출력
-
-#### 🛠️ 실습 3: 외부 접속 체험 (20분)
-- [[Ngrok](https://ngrok.com/)](https://ngrok.com) 설치 및 토큰 등록
-- `ngrok http 80` 실행 → 제공된 URL을 통해 외부 접속 확인
-- 친구에게 URL 공유하여 웹 LED 제어 테스트
-
----
-
-## 🧾 준비물
-- ESP32 DevKit V1 보드
-- USB 케이블
-- DHT11 온습도 센서 모듈
-- 브레드보드 및 점퍼 케이블
-- WiFi 연결 환경
-- Arduino IDE + 필수 라이브러리 설치:
-  - ESPAsyncWebServer
-  - DHT sensor library by Adafruit
-  - Adafruit Unified Sensor
-
----
-
-## 📘 마무리 정리 (5분)
-- IoT에서 Web Server의 활용성
-- HTML/JS + 센서 제어의 융합 가능성
-- 다음 단계: REST API, 외부 DB 연동, 앱 연계
-
----
-
-## 📌 보충 학습 자료
-- [[Random Nerd Tutorials – ESP32 Web Server](https://randomnerdtutorials.com/)](https://randomnerdtutorials.com)
-- [[Ngrok으로 IoT 장치 외부 노출하기](https://ngrok.com/)](https://ngrok.com)
-- [[MDN Web Docs – HTML & JavaScript 기초](https://developer.mozilla.org/)](https://developer.mozilla.org)
-
 ```
 
 ---
 
-이 자료를 기반으로 PPT, 강의안, 실습지로 변환하거나 분할도 가능합니다. 원하시면 Markdown → PDF 혹은 PPT 변환도 도와드릴게요! 😄  
-추가 요청 있으시면 말씀 주세요.
+## 4. 내장 LED를 제어하는 웹서버
+
+필요 라이브러리: `ESPAsyncWebServer`
+
+- HTML 파일에 `%STATE%`, `%BUTTON%`을 사용해 LED 상태 실시간 표시
+- 상태에 따라 버튼과 텍스트 자동 갱신
+
+핵심 함수:
+```cpp
+String processor(const String& var) {
+  if (var == "STATE") return ledState ? "ON" : "OFF";
+  if (var == "BUTTON") return ledState ? "<button>OFF</button>" : "<button>ON</button>";
+}
+```
+
+---
+
+## 5. DHT11 온습도센서 제어
+
+**센서 연결**
+- 데이터핀(DH11) → D18
+
+**필요 라이브러리**
+- `DHT sensor library by Adafruit`
+- `Adafruit Unified Sensor`
+
+**센서 데이터 읽기**
+```cpp
+float temp = dht.readTemperature();
+float hum = dht.readHumidity();
+```
+
+---
+
+## 6. 온습도 표시 웹서버
+
+HTML 페이지에 `%TEMPERATURE%`, `%HUMIDITY%` 자리 표시자 설정.
+
+**Javascript로 주기적 요청**
+```js
+setInterval(() => {
+  fetch("/temperature").then(res => res.text()).then(data => {
+    document.getElementById("temp").innerHTML = data;
+  });
+}, 2000);
+```
+
+ESP32 서버에서는 각각의 요청을 처리하여 값을 반환:
+```cpp
+server.on("/temperature", HTTP_GET, [](AsyncWebServerRequest *request){
+  request->send_P(200, "text/plain", String(temp).c_str());
+});
+```
+
+---
+
+## 7. 서버 외부 접속
+
+### 외부 접속 방식 소개
+
+1. **포트 포워딩**
+   - 공유기 설정 필요
+   - 공인 IP 사용
+
+2. **터널링 서비스**
+   - `Ngrok`, `Serveo`, `LocalTunnel` 등
+
+3. **고정 IP를 통한 직접 호스팅**
+   - 비용 발생
+
+---
+
+## Ngrok를 이용한 외부 접속
+
+### 1. Ngrok 가입 및 인증키 발급
+- [https://ngrok.com/](https://ngrok.com) 접속 → 회원가입
+- Dashboard에서 Authtoken 복사
+
+### 2. Ngrok 설치
+- [[다운로드 페이지](https://ngrok.com/download)](https://ngrok.com/download)에서 OS별 버전 설치
+
+### 3. 인증키 저장
+```bash
+ngrok config add-authtoken <인증키>
+```
+
+### 4. 서버 실행 (예시: ESP32가 192.168.0.5:80에서 실행 중)
+```bash
+ngrok tcp 192.168.0.5:80
+```
+
+### 5. 외부 접속 확인
+- 생성된 ngrok 주소를 외부 브라우저에서 접속
+- ex) `tcp://0.tcp.ngrok.io:12345`
+
+---
+
+## 참고자료
+
+- ESP32 공식 WiFi 라이브러리
+- Adafruit DHT 라이브러리 문서
+- Ngrok 공식 문서 및 커뮤니티 포럼
+
+```
+
