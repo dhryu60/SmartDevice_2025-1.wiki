@@ -53,7 +53,7 @@ void loop() {
   server.handleClient();
 }
 
-```cpp
+```
 
 
 # ESP32 Web Server 실습 강의안 (총 3시간)
