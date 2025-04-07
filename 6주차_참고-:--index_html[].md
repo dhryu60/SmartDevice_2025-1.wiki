@@ -1,5 +1,6 @@
-## `index_html[]`은 ESP32 웹서버에서 브라우저로 전송할 HTML 웹페이지를 정의한 코드
+## `index_html[]`은 ESP32 웹서버에서 브라우저로 전송할 HTML 웹페이지를 정의한 코드   
 
+![image](https://github.com/user-attachments/assets/4a2fad9a-becb-4c3f-ab37-a5afc22b509b)
 
 ---
 
@@ -146,6 +147,3 @@ const char index_html[] PROGMEM = R"rawliteral(
 - CSS 애니메이션이나 다크모드 추가
 
 ---
-
-궁금한 부분 더 있거나, 이 HTML을 기반으로 다양한 센서/기기 제어 페이지 만들고 싶으신가요?  
-원하시면 커스터마이징도 도와드릴게요 😄
