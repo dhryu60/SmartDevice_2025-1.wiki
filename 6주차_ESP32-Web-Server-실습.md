@@ -14,6 +14,7 @@ https://github.com/dhryu60/SmartDevice_2025-1/wiki/6%EC%A3%BC%EC%B0%A8_%EC%B0%B8
 
 웹서버는 클라이언트(브라우저)의 요청을 받아 웹페이지를 제공하는 역할을 합니다. ESP32는 간단한 웹서버를 구동해 다양한 센서 정보 제공 및 제어가 가능합니다.
 
+https://www.youtube.com/watch?v=7ujWkFyw01g
 ---
 
 ## 3. 간단한 웹서버 구축
