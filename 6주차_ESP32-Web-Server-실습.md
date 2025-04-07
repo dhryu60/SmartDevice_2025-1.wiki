@@ -53,12 +53,9 @@ void loop() {
   server.handleClient();
 }
 
-다음은 업로드하신 `챕터5.Web Server.pdf` 자료를 바탕으로 구성한 **ESP32 Web Server 강의안**입니다.  
-총 **3시간 분량**으로, **2시간 강의 + 1시간 실습**을 기준으로 설계하였으며, `Markdown` 형식으로 제공드립니다.
+```cpp
 
----
 
-```markdown
 # ESP32 Web Server 실습 강의안 (총 3시간)
 
 ---
