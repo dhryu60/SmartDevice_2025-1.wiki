@@ -50,7 +50,8 @@ void loop() {
   }
 }
 ```
-
+- 코드 설명   
+https://github.com/dhryu60/SmartDevice_2025-1/wiki/6%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-:--%EA%B0%84%EB%8B%A8%ED%95%9C-%EC%9B%B9%EC%84%9C%EB%B2%84-%EA%B5%AC%EC%B6%95-%EC%BD%94%EB%93%9C-%EC%84%A4%EB%AA%85
 ---
 
 ## 4. 내장 LED를 제어하는 웹서버
