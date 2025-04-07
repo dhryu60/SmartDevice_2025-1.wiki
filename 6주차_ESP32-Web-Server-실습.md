@@ -68,6 +68,8 @@ String processor(const String& var) {
   if (var == "BUTTON") return ledState ? "<button>OFF</button>" : "<button>ON</button>";
 }
 ```
+- 코드 설명   
+https://github.com/dhryu60/SmartDevice_2025-1/wiki/6%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-:--%EB%82%B4%EC%9E%A5-LED%EB%A5%BC-%EC%A0%9C%EC%96%B4%ED%95%98%EB%8A%94-%EC%9B%B9%EC%84%9C%EB%B2%84
 
 ---
 
