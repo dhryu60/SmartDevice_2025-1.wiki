@@ -148,6 +148,11 @@ ngrok tcp 192.168.0.5:80
 
 ## 참고자료
 
+[챕터5.Web Server.pdf](https://github.com/user-attachments/files/19627449/5.Web.Server.pdf)
+[5장웹서버.pdf](https://github.com/user-attachments/files/19627486/5.pdf)
+[챕터5.WEBserver.zip](https://github.com/user-attachments/files/19627492/5.WEBserver.zip)
+
+
 - ESP32 공식 WiFi 라이브러리
 - Adafruit DHT 라이브러리 문서
 - Ngrok 공식 문서 및 커뮤니티 포럼
