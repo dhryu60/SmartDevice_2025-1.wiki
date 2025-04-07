@@ -61,6 +61,9 @@ const char index_html[] PROGMEM = R"rawliteral( ... )rawliteral";
 - 웹 브라우저에 표시될 HTML 코드 (내장 메모리 `PROGMEM`에 저장)
 - `%STATE%` 와 `%BUTTON%` → 템플릿 자리표시자, 코드로 치환됨
 
+
+- 상세 설명   
+https://github.com/dhryu60/SmartDevice_2025-1/wiki/6%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-:--index_html%5B%5D
 ---
 
 ### 🔁 템플릿 치환 함수
