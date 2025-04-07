@@ -6,6 +6,8 @@ ESP32는 내장 WiFi 기능을 통해 웹서버 기능을 구현할 수 있습�
 - **STA 모드**: 기존 WiFi 네트워크에 클라이언트로 접속
 - **AP 모드**: ESP32 자체가 WiFi 네트워크 제공 (Soft AP)
 
+https://github.com/dhryu60/SmartDevice_2025-1/wiki/6%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-:--ESP32-Wi%E2%80%90Fi-%EB%AA%A8%EB%93%9C
+
 ---
 
 ## 2. 웹서버 개념
