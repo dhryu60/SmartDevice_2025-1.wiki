@@ -16,6 +16,8 @@ https://github.com/dhryu60/SmartDevice_2025-1/wiki/6%EC%A3%BC%EC%B0%A8_%EC%B0%B8
 
 https://www.youtube.com/watch?v=7ujWkFyw01g
 
+- 웹이란?   
+https://www.youtube.com/watch?v=1JjUYaoxJ9Y
 ---
 
 ## 3. 간단한 웹서버 구축
