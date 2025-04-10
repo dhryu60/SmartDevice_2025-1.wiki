@@ -1,5 +1,6 @@
 AJAX(Asynchronous JavaScript and XML) 
 - 이 기능은 웹페이지를 새로고침하지 않고도 ESP32로부터 센서값(온도, 습도)**을 주기적으로 받아와서 자동으로 웹페이지에 표시하는 데 사용됨.
+- 참고 : https://www.youtube.com/watch?v=nKD1atl6cAw
 
 ---
 
