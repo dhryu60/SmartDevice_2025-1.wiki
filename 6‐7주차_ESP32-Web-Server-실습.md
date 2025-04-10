@@ -111,7 +111,9 @@ server.on("/temperature", HTTP_GET, [](AsyncWebServerRequest *request){
   request->send_P(200, "text/plain", String(temp).c_str());
 });
 ```
+- 코드 설명   
 
+https://github.com/dhryu60/SmartDevice_2025-1/wiki/6%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-:--%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%98%A8%EB%8F%84-%EC%8A%B5%EB%8F%84-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%ED%91%9C%EC%8B%9C%ED%95%98%EB%8A%94-ESP32-%EC%BD%94%EB%93%9C
 ---
 
 ## 7. 서버 외부 접속
