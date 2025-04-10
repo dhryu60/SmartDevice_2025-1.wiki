@@ -73,6 +73,9 @@ String processor(const String& var) {
 - 코드 설명   
 https://github.com/dhryu60/SmartDevice_2025-1/wiki/6%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-:--%EB%82%B4%EC%9E%A5-LED%EB%A5%BC-%EC%A0%9C%EC%96%B4%ED%95%98%EB%8A%94-%EC%9B%B9%EC%84%9C%EB%B2%84
 
+- 텍스트 기반 코드   
+https://github.com/dhryu60/SmartDevice_2025-1/wiki/6%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-:--%EB%82%B4%EC%9E%A5-LED%EB%A5%BC-%EC%A0%9C%EC%96%B4%ED%95%98%EB%8A%94-%EC%9B%B9%EC%84%9C%EB%B2%84(TEXT-%EA%B8%B0%EB%B0%98)
+
 ---
 
 ## 5. DHT11 온습도센서 제어
