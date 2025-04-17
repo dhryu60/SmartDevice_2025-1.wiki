@@ -89,8 +89,13 @@
 | 5V      | Vcc |
 | GND     | GND |
 
+
+![image](https://github.com/user-attachments/assets/70c6569d-b0a5-4d70-862c-cbd452f63cf3)
+
 ### 동작 설명
 - 능동 부저는 전기 신호만 주면 소리가 나는 장치입니다.
+
+
 
 ### MQTT Subscriber
 - **토픽**: `"user1/esp32/buzzer"` 구독
