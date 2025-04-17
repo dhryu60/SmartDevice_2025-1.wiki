@@ -35,6 +35,9 @@
 - **Echo 핀**: 반사된 초음파 수신 (Input)
 - **거리 계산**: Echo 핀으로 들어오는 신호 시간을 측정하여 거리 계산
 
+![image](https://github.com/user-attachments/assets/fbcb743b-0818-412a-af71-98dcfc91bdfa)
+
+
 ### 실행 결과
 - 1초 간격으로 물체와 초음파 센서 사이의 거리가 출력됩니다.
 
