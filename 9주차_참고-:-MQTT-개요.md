@@ -43,6 +43,10 @@
 - **Broker**: 메시지를 수신하고, 구독자에게 전달
 - **Subscriber**: 관심 있는 토픽을 구독하고 메시지를 받음
 
+
+![image](https://github.com/user-attachments/assets/b3c40d1c-1f4c-4b67-a08d-463cb22b0ff2)
+
+
 ---
 
 ## MQTT 주요 용어
