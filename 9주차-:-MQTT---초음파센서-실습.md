@@ -61,6 +61,9 @@
 - 초음파 센서 값을  
   `"user1/esp32/ultra"` 토픽으로 Publish
 
+### 코드 설명
+- https://github.com/dhryu60/SmartDevice_2025-1/wiki/9%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-:-%EC%8B%A4%EC%8A%B52-%EC%BD%94%EB%93%9C%EC%84%A4%EB%AA%85
+
 ### 실행 결과
 - **MQTT Dashboard 앱** 설치
 - **"초음파 센서" 대시보드** 생성
