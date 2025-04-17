@@ -68,7 +68,10 @@
 - **MQTT Dashboard 앱** 설치
 - **"초음파 센서" 대시보드** 생성
 - **텍스트 위젯** 추가 및 설정
-- 앱에서 실시간 거리 값 확인
+- 앱에서 실시간 거리 값 확인   
+
+![image](https://github.com/user-attachments/assets/a947aef0-aa98-40b1-8daf-8cff25825bac)
+
 
 ---
 
