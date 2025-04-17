@@ -42,7 +42,7 @@
 - 1초 간격으로 물체와 초음파 센서 사이의 거리가 출력됩니다.
 
 ### 코드 설명   
-https://github.com/dhryu60/SmartDevice_2025-1/wiki/9%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-:-%EC%8B%A4%EC%8A%B51-%EC%BD%94%EB%93%9C%EC%84%A4%EB%AA%85
+- https://github.com/dhryu60/SmartDevice_2025-1/wiki/9%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-:-%EC%8B%A4%EC%8A%B51-%EC%BD%94%EB%93%9C%EC%84%A4%EB%AA%85
 ---
 
 ## 3. 초음파 센서 데이터 MQTT로 Publish
