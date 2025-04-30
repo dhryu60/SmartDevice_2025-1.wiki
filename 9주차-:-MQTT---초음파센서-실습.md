@@ -124,6 +124,9 @@
 
 ---
 
+- PPT
+[챕터6.MQTT.pdf](https://github.com/user-attachments/files/19970649/6.MQTT.pdf)
 
 
-
+- 코드
+[챕터6.MQTT.zip](https://github.com/user-attachments/files/19970653/6.MQTT.zip)
