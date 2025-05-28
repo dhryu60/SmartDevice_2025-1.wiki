@@ -78,5 +78,9 @@ struct tm* timeinfo = localtime(&rawtime);
 * OLED 디스플레이에 현재 시간과 날짜, 요일이 표시되는 디지털 시계가 완성된다.
 
 ---
+## PPT와 소스코드 
+
+
+
 
 
