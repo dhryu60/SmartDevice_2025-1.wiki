@@ -81,8 +81,8 @@ struct tm* timeinfo = localtime(&rawtime);
 ## PPT와 소스코드 
 
 
-
 [챕터9.NTP 서버 활용.pdf](https://github.com/user-attachments/files/20473554/9.NTP.pdf)   
+
 [챕터9.NTP를 이용한 디지털 시계.zip](https://github.com/user-attachments/files/20473558/9.NTP.zip)
 
 
